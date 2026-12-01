@@ -203,3 +203,4 @@ Nhà sáng tạo nội dung
 Tài khoản trên app/web Hoa Sen Home
 Khách mua online
 Tải app Hoa Sen Home để xem khuyến mãi được cập nhật trên app; quyền lợi
+ “Chỉ dùng thông tin trong SỔ TAY CHÍNH SÁCH KHÁCH HÀNG ở cuối hướng dẫn này.”
