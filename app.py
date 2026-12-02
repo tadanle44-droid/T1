@@ -21,7 +21,7 @@ LOI_CHAO = "Chào bạn, mình là Sen, trợ lý AI của Tôn Hoa Sen. Mình g
 CAU_HOI_GOI_Y = [
     "Mình có bao lâu để trả hàng?",
     "Phí giao hàng bao nhiêu?",
-    "Đổi size có mất phí không?",
+    "Trả hàng có mất phí không?",
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "18001515"
