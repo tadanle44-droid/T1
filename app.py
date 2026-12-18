@@ -14,17 +14,17 @@ import streamlit as st
 from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
-TEN_CONG_TY = "Tôn Hoa Sen"
+TEN_CONG_TY = " Hoa Sen"
 TEN_BOT = "Sen"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Sen, trợ lý AI của Tôn Hoa Sen. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+LOI_CHAO = "Chào bạn, mình là Sen, trợ lý AI của Hoa Sen. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
 CAU_HOI_GOI_Y = [
     "Mình có bao lâu để trả hàng?",
     "Phí giao hàng bao nhiêu?",
     "Trả hàng có mất phí không?",
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
-HOTLINE = "18001515"
+HOTLINE = "18004444"
 MAU_CHU_DAO = "#0F6E5C"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
 LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
 # =====================================================================================
